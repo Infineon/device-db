@@ -1,52 +1,34 @@
-# Device Database v4.42.0
+# Device Database v4.43.0
 
 For details, refer to [README.md](./README.md).
 
 ## Version info
 
-* Add PSOC™ 4100SL device support.
-* Add CYT4EN device support.
-* Add CY8C4147LCE-HV453 part number.
+* Add new PSOC™ Control PSC3M6 and PSC3P6 part numbers.
 * Minor bug fixes.
 
 ## Recommended device support libraries
 
-* mtb-pdl-cat1 >= 3.24.0
-* mtb-pdl-cat2 >= 2.22.0
+* mtb-pdl-cat1 >= 3.26.0
+* mtb-pdl-cat2 >= 2.24.0
 * mtb-xmclib-cat3 >= 4.7.0
 * mtb-pdl-cat5 >= 5.1.0
 * mtb-dsl-psc1m3 >= 1.0.0
-* mtb-dsl-psc3m6 >= 1.1.0
-* mtb-dsl-psc3m8 >= 1.2.0
-* mtb-dsl-pse8xxgo >= 1.8.0
-* mtb-dsl-pse8xxgp >= 1.8.0
-* mtb-dsl-pse8x6 >= 1.2.0
+* mtb-dsl-psc3m6 >= 1.2.0
+* mtb-dsl-psc3m8 >= 1.3.0
+* mtb-dsl-pse8xxgo >= 1.9.0
+* mtb-dsl-pse8xxgp >= 1.9.0
+* mtb-dsl-pse8x6 >= 1.3.0
 
 ## Added devices
-### PSOC™ 4
-#### PSoC 4 HV PA 144k
-* CY8C4147LCE-HV453
+### PSOC™ Control
+#### PSC3M6
+* PSC3M6GES3LHQ1
+* PSC3M6FDS2LHQ1
 
-#### PSoC 4100SL
-* CY8C4145ZZI-S401T
-* CY8C4145LQI-S401T
-* CY8C4145ZZQ-S401T
-* CY8C4145LQQ-S401T
-
-### TRAVEO™
-#### CYT4EN
-* CYT4ENDDAS
-* CYT4ENDDCS
-* CYT4ENDDES
-* CYT4ENDDGS
-* CYT4ENDDJS
-* CYT4ENDDLS
-* CYT4ENDDNS
-* CYT4ENDDQS
-* CYT4ENDDVS
-* CYT4ENDDYS
-* CYT4ENDDSS
-* CYT4ENDDZS
+#### PSC3P6
+* PSC3P6GES3LHQ1
+* PSC3P6FDS2LHQ1
 
 
 
@@ -60,6 +42,13 @@ For details, refer to [README.md](./README.md).
 ---
 
 ## Previous releases
+
+### v4.42.0 (Nov 27, 2026)
+
+* Add PSOC™ 4100SL device support.
+* Add CYT4EN device support.
+* Add CY8C4147LCE-HV453 part number.
+* Minor bug fixes.
 
 ### v4.41.0 (Sep 15, 2026)
 

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CyMemoryConfiguration xmlns="http://cypress.com/xsd/cy_qspi_configurator_memory_v2" version="5">
   <PartNumber volatile="true">APS12808O-OBR-WB</PartNumber>
-  <Description>128Mb OPI Xccela DDR PSRAM, 1.8V, up to 200 MHz</Description>
-  <NumberOfAddress>0x03</NumberOfAddress>
+  <Description>128Mb OPI Xccela DDR PSRAM, 1.8V, 133 MHz baseline (device max 200 MHz). Application must set MR0[5]=1 (fixed latency) before enabling XIP; power-up default is variable latency, which SMIF does not support. 200 MHz also needs MR0/MR4 latency writes.</Description>
+  <NumberOfAddress>0x04</NumberOfAddress>
   <SizeOfMemory>0x1000000</SizeOfMemory>
   <EraseBlockSize>0x800</EraseBlockSize>
   <ProgramPageSize>0x800</ProgramPageSize>
@@ -13,7 +13,7 @@
   <EraseTime>1</EraseTime>
   <ChipEraseTime>16</ChipEraseTime>
   <ProgramTime>8</ProgramTime>
-  <FrequencyOfOperation>CY_SMIF_200MHZ_OPERATION</FrequencyOfOperation>
+  <FrequencyOfOperation>CY_SMIF_133MHZ_OPERATION</FrequencyOfOperation>
   <LatencyCyclesMask>0x1C</LatencyCyclesMask>
   <LatencyCyclesRegisterAddress>0x00</LatencyCyclesRegisterAddress>
   <DataLearningPatternSize>0x00</DataLearningPatternSize>
@@ -24,56 +24,56 @@
     <Command>
       <CommandDescription>Read</CommandDescription>
       <CommandName>readCmd</CommandName>
-      <CommandNumber>0x00</CommandNumber>
+      <CommandNumber>0x0000</CommandNumber>
       <CmdWidth>CY_SMIF_WIDTH_OCTAL</CmdWidth>
       <CmdRate>CY_SMIF_DDR</CmdRate>
       <AddrWidth>CY_SMIF_WIDTH_OCTAL</AddrWidth>
       <AddrRate>CY_SMIF_DDR</AddrRate>
       <Mode>0xFFFFFFFF</Mode>
       <ModeWidth>CY_SMIF_WIDTH_NA</ModeWidth>
-      <DummyCycles>7</DummyCycles>
+      <DummyCycles>9</DummyCycles>
       <DataWidth>CY_SMIF_WIDTH_OCTAL</DataWidth>
       <DataRate>CY_SMIF_DDR</DataRate>
     </Command>
     <Command>
       <CommandDescription>Program</CommandDescription>
       <CommandName>programCmd</CommandName>
-      <CommandNumber>0x80</CommandNumber>
+      <CommandNumber>0x8080</CommandNumber>
       <CmdWidth>CY_SMIF_WIDTH_OCTAL</CmdWidth>
       <CmdRate>CY_SMIF_DDR</CmdRate>
       <AddrWidth>CY_SMIF_WIDTH_OCTAL</AddrWidth>
       <AddrRate>CY_SMIF_DDR</AddrRate>
       <Mode>0xFFFFFFFF</Mode>
       <ModeWidth>CY_SMIF_WIDTH_NA</ModeWidth>
-      <DummyCycles>7</DummyCycles>
+      <DummyCycles>4</DummyCycles>
       <DataWidth>CY_SMIF_WIDTH_OCTAL</DataWidth>
       <DataRate>CY_SMIF_DDR</DataRate>
     </Command>
     <Command>
       <CommandDescription>Read QE Register</CommandDescription>
       <CommandName>readStsRegQeCmd</CommandName>
-      <CommandNumber>0x40</CommandNumber>
+      <CommandNumber>0x4040</CommandNumber>
       <CmdWidth>CY_SMIF_WIDTH_OCTAL</CmdWidth>
       <CmdRate>CY_SMIF_DDR</CmdRate>
       <AddrWidth>CY_SMIF_WIDTH_OCTAL</AddrWidth>
       <AddrRate>CY_SMIF_DDR</AddrRate>
       <Mode>0xFFFFFFFF</Mode>
       <ModeWidth>CY_SMIF_WIDTH_NA</ModeWidth>
-      <DummyCycles>7</DummyCycles>
+      <DummyCycles>4</DummyCycles>
       <DataWidth>CY_SMIF_WIDTH_OCTAL</DataWidth>
       <DataRate>CY_SMIF_DDR</DataRate>
     </Command>
     <Command>
       <CommandDescription>Write QE Register</CommandDescription>
       <CommandName>writeStsRegQeCmd</CommandName>
-      <CommandNumber>0xC0</CommandNumber>
+      <CommandNumber>0xC0C0</CommandNumber>
       <CmdWidth>CY_SMIF_WIDTH_OCTAL</CmdWidth>
       <CmdRate>CY_SMIF_DDR</CmdRate>
       <AddrWidth>CY_SMIF_WIDTH_OCTAL</AddrWidth>
       <AddrRate>CY_SMIF_DDR</AddrRate>
       <Mode>0xFFFFFFFF</Mode>
       <ModeWidth>CY_SMIF_WIDTH_NA</ModeWidth>
-      <DummyCycles>1</DummyCycles>
+      <DummyCycles>0</DummyCycles>
       <DataWidth>CY_SMIF_WIDTH_OCTAL</DataWidth>
       <DataRate>CY_SMIF_DDR</DataRate>
     </Command>
